@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-11-26",
   "kospi": [
     {
       "rank": 1,
       "name": "삼성전자",
       "code": "005930",
-      "price": "170,700",
+      "price": "171,300",
       "change": "0%",
       "tag": "반도체/IT",
       "performance": [
@@ -45,7 +45,7 @@
       "rank": 2,
       "name": "SK하이닉스",
       "code": "000660",
-      "price": "1,030,000",
+      "price": "1,053,000",
       "change": "0%",
       "tag": "반도체/메모리",
       "performance": [
@@ -85,7 +85,7 @@
       "rank": 3,
       "name": "삼성전자우",
       "code": "005935",
-      "price": "134,800",
+      "price": "137,000",
       "change": "0%",
       "tag": "우선주/반도체",
       "performance": [
@@ -125,7 +125,7 @@
       "rank": 4,
       "name": "SK스퀘어",
       "code": "402340",
-      "price": "635,000",
+      "price": "652,000",
       "change": "0%",
       "tag": "지주사/투자",
       "performance": [
@@ -165,7 +165,7 @@
       "rank": 5,
       "name": "LG에너지솔루션",
       "code": "373220",
-      "price": "308,500",
+      "price": "302,000",
       "change": "0%",
       "tag": "2차전지/배터리",
       "performance": [
@@ -205,7 +205,7 @@
       "rank": 6,
       "name": "삼성바이오로직스",
       "code": "207940",
-      "price": "1,363,000",
+      "price": "1,337,000",
       "change": "0%",
       "tag": "바이오/의약품",
       "performance": [
@@ -245,7 +245,7 @@
       "rank": 7,
       "name": "삼성전기",
       "code": "009150",
-      "price": "755,000",
+      "price": "784,000",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -285,7 +285,7 @@
       "rank": 8,
       "name": "현대차",
       "code": "005380",
-      "price": "269,500",
+      "price": "259,000",
       "change": "0%",
       "tag": "자동차/모빌리티",
       "performance": [
@@ -325,7 +325,7 @@
       "rank": 9,
       "name": "KB금융",
       "code": "105560",
-      "price": "148,100",
+      "price": "145,300",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -365,7 +365,7 @@
       "rank": 10,
       "name": "셀트리온",
       "code": "068270",
-      "price": "217,000",
+      "price": "215,500",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -407,7 +407,7 @@
       "rank": 1,
       "name": "알테오젠",
       "code": "196170",
-      "price": "169,600",
+      "price": "170,300",
       "change": "0%",
       "tag": "바이오/플랫폼",
       "performance": [
@@ -445,9 +445,49 @@
     },
     {
       "rank": 2,
+      "name": "레인보우로보틱스",
+      "code": "277810",
+      "price": "467,000",
+      "change": "0%",
+      "tag": "로봇/AI",
+      "performance": [
+        {
+          "label": "매출액",
+          "value": "최신 집계 중",
+          "change": "N/A"
+        },
+        {
+          "label": "영업이익",
+          "value": "최신 집계 중",
+          "change": "N/A"
+        },
+        {
+          "label": "당기순이익",
+          "value": "최신 집계 중",
+          "change": "N/A"
+        },
+        {
+          "label": "영업이익률",
+          "value": "N/A",
+          "change": "N/A"
+        },
+        {
+          "label": "ROE",
+          "value": "N/A",
+          "change": "N/A"
+        },
+        {
+          "label": "부채비율",
+          "value": "N/A",
+          "change": "N/A"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "name": "에코프로비엠",
       "code": "247540",
-      "price": "84,300",
+      "price": "81,100",
       "change": "0%",
       "tag": "2차전지/부품",
       "performance": [
@@ -484,52 +524,12 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "에코프로",
       "code": "086520",
-      "price": "66,300",
+      "price": "64,000",
       "change": "0%",
       "tag": "2차전지/소재",
-      "performance": [
-        {
-          "label": "매출액",
-          "value": "최신 집계 중",
-          "change": "N/A"
-        },
-        {
-          "label": "영업이익",
-          "value": "최신 집계 중",
-          "change": "N/A"
-        },
-        {
-          "label": "당기순이익",
-          "value": "최신 집계 중",
-          "change": "N/A"
-        },
-        {
-          "label": "영업이익률",
-          "value": "N/A",
-          "change": "N/A"
-        },
-        {
-          "label": "ROE",
-          "value": "N/A",
-          "change": "N/A"
-        },
-        {
-          "label": "부채비율",
-          "value": "N/A",
-          "change": "N/A"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "레인보우로보틱스",
-      "code": "277810",
-      "price": "463,500",
-      "change": "0%",
-      "tag": "로봇/AI",
       "performance": [
         {
           "label": "매출액",
@@ -567,7 +567,7 @@
       "rank": 5,
       "name": "주성엔지니어링",
       "code": "036930",
-      "price": "132,700",
+      "price": "137,200",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -607,7 +607,7 @@
       "rank": 6,
       "name": "로보티즈",
       "code": "108490",
-      "price": "288,500",
+      "price": "280,500",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -647,7 +647,7 @@
       "rank": 7,
       "name": "심텍",
       "code": "222800",
-      "price": "101,900",
+      "price": "102,600",
       "change": "0%",
       "tag": "기타",
       "performance": [
@@ -685,9 +685,9 @@
     },
     {
       "rank": 8,
-      "name": "HLB",
-      "code": "028300",
-      "price": "28,250",
+      "name": "삼천당제약",
+      "code": "000250",
+      "price": "166,400",
       "change": "0%",
       "tag": "제약/바이오",
       "performance": [
@@ -725,9 +725,9 @@
     },
     {
       "rank": 9,
-      "name": "삼천당제약",
-      "code": "000250",
-      "price": "151,800",
+      "name": "HLB",
+      "code": "028300",
+      "price": "29,000",
       "change": "0%",
       "tag": "제약/바이오",
       "performance": [
@@ -767,7 +767,7 @@
       "rank": 10,
       "name": "리노공업",
       "code": "058470",
-      "price": "45,750",
+      "price": "46,750",
       "change": "0%",
       "tag": "반도체/검사",
       "performance": [
